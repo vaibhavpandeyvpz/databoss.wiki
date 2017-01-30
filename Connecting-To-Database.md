@@ -11,16 +11,17 @@ To create a **Databoss** connection, you need to pass a few required (and a few 
 
 Maximum possible options are listed below:
 
-|Name      |Optional |Default                                                                                         |
-|----------|:-------:|:----------------------------------------------------------------------------------------------:|
-|`driver`  |**Yes**  |`mysql`                                                                                         |
-|`host`    |**Yes**  |`localhost`                                                                                     |
-|`port`    |**Yes**  |                                                                                                |
-|`username`|**No**   |                                                                                                |
-|`password`|**Yes**  |                                                                                                |
-|`charset` |**Yes**  |`utf8`                                                                                          |
-|`prefix`  |**Yes**  |                                                                                                |
-|`options` |**Yes**  | [See](https://github.com/vaibhavpandeyvpz/databoss/blob/master/src/ConnectionAbstract.php#L75) |
+|Name       |Optional |Default                                                                                         |
+|-----------|:-------:|:----------------------------------------------------------------------------------------------:|
+|`driver`   |**Yes**  |`mysql`                                                                                         |
+|`host`     |**Yes**  |`localhost`                                                                                     |
+|`port`     |**Yes**  |                                                                                                |
+|`database` |**No**   |                                                                                                |
+|`username` |**No**   |                                                                                                |
+|`password` |**Yes**  |                                                                                                |
+|`charset`  |**Yes**  |`utf8`                                                                                          |
+|`prefix`   |**Yes**  |                                                                                                |
+|`options`  |**Yes**  | [See](https://github.com/vaibhavpandeyvpz/databoss/blob/master/src/ConnectionAbstract.php#L75) |
 
 For e.g. to connect with a [MySQL](https://www.mysql.com/)/[MariaDB](https://mariadb.org/) database, you can create an instance of `Databoss\Connection` as shown below:
 
